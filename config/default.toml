@@ -1,0 +1,11 @@
+[server]
+host = "0.0.0.0"
+port = 8080
+
+[target]
+url = "http://localhost:9000/github-webhook"
+secret = ""
+
+[webhook]
+verify_gitea_signature = false
+gitea_secret = ""
